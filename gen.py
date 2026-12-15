@@ -204,7 +204,7 @@ def how():
 # ---------------------------------------------------------------- experience
 def experience():
     jobs = [
-        ("Mobile Engineer Intern", "Sensio Enterprises · Bangalore", "Jun 2026 — now", "Flutter apps for BLE healthcare devices, real-time sensor streaming, Isar pipelines"),
+        ("Mobile Engineer", "Sensio Enterprises · Bangalore · full-time", "Jun 2026 — now", "Flutter apps for BLE healthcare devices, real-time sensor streaming, Isar pipelines"),
         ("Mobile Application Developer", "Stealth Startup · remote", "Jun 2026", "Short- and long-form video streaming platform with a recommendation engine"),
         ("Full Stack Developer", "Advan Drive Technologies · VibeMap", "Sep 2025 — Apr 2026", "Location-based social platform, real-time chat, hyperlocal commerce app"),
         ("Backend Engineer", "MeraNivas · freelance", "Jan 2025 — Jan 2026", "Multi-society platform: roles, QR visitor passes, billing, subscriptions"),
