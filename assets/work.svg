@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="70" viewBox="0 0 840 70" fill="none"><style>
+.s{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI','Inter',Helvetica,Arial,sans-serif} .m{font-family:ui-monospace,SFMono-Regular,'JetBrains Mono',Menlo,Consolas,monospace} .q{font-family:'Iowan Old Style','Palatino Linotype',Palatino,Georgia,serif}
+.up{opacity:0;animation:up .7s cubic-bezier(.2,.7,.2,1) forwards}
+@keyframes up{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;opacity:1!important}}
+</style><rect x=".5" y=".5" width="839" height="69" rx="14" fill="#0a0a0a" stroke="#262626"/><circle cx="32" cy="35" r="4" fill="#fafafa"><animate attributeName="opacity" values="1;.25;1" dur="2s" repeatCount="indefinite"/></circle><text x="44" y="40" class="s" font-size="17" font-weight="600" fill="#fafafa">Selected work</text><text x="44" y="60" class="m" font-size="11.5" fill="#525252">things I built and shipped · click a card</text></svg>

@@ -1,92 +1,42 @@
-<div align="center">
+<!-- Layout adapted from github.com/jxngrx/jxngrx. Regenerate the SVGs with: python3 gen.py -->
 
-<img src="./ascii.svg" width="460" alt="Anuj Kaushik"/>
+<p align="center">
+  <a href="https://www.anujkaushik.in"><img src="assets/hero.svg" width="100%" alt="Anuj Kaushik — AI Software Engineer. Mobile, backend, system design."/></a>
+</p>
 
-<img src="./name.svg" width="460" alt="kxushix"/>
+<p align="center">
+  <a href="https://www.anujkaushik.in"><img src="https://img.shields.io/badge/anujkaushik.in-0a0a0a?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/></a>
+  <a href="https://www.linkedin.com/in/kxushix/"><img src="https://img.shields.io/badge/LinkedIn-0a0a0a?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="https://x.com/kxushix"><img src="https://img.shields.io/badge/X-0a0a0a?style=for-the-badge&logo=x&logoColor=white" alt="X"/></a>
+  <a href="https://www.anujkaushik.in/resume"><img src="https://img.shields.io/badge/Resume-0a0a0a?style=for-the-badge&logo=readdotcv&logoColor=white" alt="Resume"/></a>
+  <a href="mailto:work@anujkaushik.in"><img src="https://img.shields.io/badge/work@anujkaushik.in-0a0a0a?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+</p>
 
-<img src="./stats.svg" width="620" alt="Contributions in the last year"/>
+<p align="center"><img src="assets/impact.svg" width="100%" alt="Impact: 3+ years building, 7 roles, 3 live projects, 23 tools"/></p>
 
-[anujkaushik.in](https://www.anujkaushik.in/) &nbsp;·&nbsp;
-[linkedin](https://www.linkedin.com/in/kxushix/) &nbsp;·&nbsp;
-[twitter](https://twitter.com/kxushix) &nbsp;·&nbsp;
-[email](mailto:work@anujkaushik.in)
+<p align="center"><img src="assets/quote.svg" width="100%" alt="I build things that talk to the real world."/></p>
 
-</div>
+<p align="center"><img src="assets/how.svg" width="100%" alt="How I work: Design, Connect, Persist, Ship"/></p>
 
-<img src="./hd-about.svg" width="620" alt="about"/>
+<p align="center"><img src="assets/work.svg" width="100%" alt="Selected work"/></p>
 
-> SDE Intern @Sensio Enterprises || Flutter Developer | Backend & Real-Time Systems<br>
-> Ex-Intern @Advan Drive, @MediaJedi, @JobToken
+<p align="center">
+  <a href="https://github.com/kxushix/apktrace"><img src="assets/card-apktrace.svg" width="49%" alt="ApkTrace"/></a>
+  <a href="https://github.com/kxushix/neoshare"><img src="assets/card-neoshare.svg" width="49%" alt="NeoShare"/></a>
+  <a href="https://github.com/kxushix/College_Management_System"><img src="assets/card-college.svg" width="49%" alt="College Management System"/></a>
+</p>
 
-I build production-grade mobile applications and backend systems that are designed to scale.<br>
-I independently built **Mera Nivas** — a complete society management platform.<br>
-I also built **NeoShare** for real-time P2P file transfers and **VibeMap** for location-based social networking.
+<p align="center"><img src="assets/experience.svg" width="100%" alt="Experience: Sensio, Stealth Startup, Advan Drive Technologies, MeraNivas, MediaJedi, JobToken, GeekHub UIET"/></p>
 
-<img src="./hd-stack.svg" width="620" alt="stack"/>
+<p align="center"><img src="assets/stack.svg" width="100%" alt="Stack: Flutter, Dart, TypeScript, JavaScript, Java, SQL, Node.js, Express.js, Prisma, PostgreSQL, MongoDB, MySQL, SQLite, Redis, Firebase, Docker, AWS, Vercel"/></p>
 
-<samp>flutter &nbsp; dart &nbsp; node.js &nbsp; typescript &nbsp; postgresql &nbsp; mongodb &nbsp; aws &nbsp; firebase &nbsp; docker &nbsp; bloc</samp>
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=kxushix&show_icons=true&hide_title=true&bg_color=0a0a0a&text_color=a3a3a3&icon_color=fafafa&border_color=262626&border_radius=14&ring_color=fafafa" height="150" alt="GitHub stats"/>
+  <img src="https://streak-stats.demolab.com?user=kxushix&background=0a0a0a&border=262626&stroke=262626&ring=fafafa&fire=fafafa&currStreakNum=fafafa&sideNums=fafafa&currStreakLabel=a3a3a3&sideLabels=a3a3a3&dates=525252&border_radius=14" height="150" alt="Contribution streak"/>
+</p>
 
-<img src="./hd-experience.svg" width="620" alt="experience"/>
+<p align="center">
+  <img src="https://raw.githubusercontent.com/kxushix/kxushix/output/snake.svg" width="100%" alt="Contribution snake"/>
+</p>
 
-**Sensio Enterprises** &nbsp;·&nbsp; <samp>Software Developer Intern</samp><br>
-June 2026 - Present
-
-**Advan Drive Technologies** &nbsp;·&nbsp; <samp>Full-stack Developer Intern</samp><br>
-September 2025 - April 2026
-
-**Mera Nivas** &nbsp;·&nbsp; <samp>Backend Developer</samp><br>
-January 2025 - February 2026
-
-**MediaJedi** &nbsp;·&nbsp; <samp>Full-stack Developer Intern</samp><br>
-April 2025 - June 2025
-
-**JobToken** &nbsp;·&nbsp; <samp>Flutter Developer Intern</samp><br>
-November 2024 - April 2025
-
-<img src="./hd-projects.svg" width="620" alt="projects"/>
-
-**Mera Nivas** &nbsp;·&nbsp; <samp>flutter, node.js, aws</samp><br>
-Complete society management platform developed end-to-end to production release.<br>
-Features mobile apps, backend architecture, CI/CD pipelines, and core modules.
-
-**VibeMap** &nbsp;·&nbsp; <samp>flutter, bloc, node.js, postgresql</samp><br>
-Location-based social platform with custom Flutter client and backend infrastructure.<br>
-Real-time API caching, OTA updates, and efficient media handling.
-
-**NeoShare** &nbsp;·&nbsp; <samp>flutter</samp><br>
-Real-time peer-to-peer file transfer app with resumable uploads and integrity verification.
-
-<img src="./hd-stats.svg" width="620" alt="stats"/>
-
-<div align="center">
-
-<img src="./streak.svg" width="620" alt="Current and longest streak"/>
-
-<img src="./langs.svg" width="620" alt="Top languages by bytes and by repo"/>
-
-<img src="./year.svg" width="620" alt="The last year, one character per day"/>
-
-</div>
-
-<img src="./hd-about-this-page.svg" width="620" alt="about this page"/>
-
-Every graphic here is generated, not embedded from anyone else's server.<br>
-`ascii.svg` is a photo pushed through a character ramp by<br>
-[`scripts/make_portrait.py`](scripts/make_portrait.py), and `name.svg` is the handle<br>
-set in JetBrains Mono and pushed through the same ramp by<br>
-[`scripts/make_wordmark.py`](scripts/make_wordmark.py); the stat graphics and<br>
-these section headings are drawn by [a scheduled action](.github/workflows/stats.yml)<br>
-straight from the GitHub GraphQL API, once a day, committing only what changed.
-
-They animate with SMIL inside the SVG, because GitHub strips scripts from<br>
-READMEs — and since nothing loads from a third party, nothing here can<br>
-rate-limit or go dark. The headings are SVGs for the same reason: GitHub also<br>
-strips CSS, so an image is the only way to put this page's own typeface on them.
-
-The typeface is [JetBrains Mono](scripts/fonts), subset to just the characters<br>
-each graphic draws and inlined as base64. That isn't only for looks: the<br>
-portrait's grid assumes an advance width of exactly 0.600 em, and a viewer whose<br>
-default monospace is narrower would otherwise see it squeezed.
-
-Language totals cover public repositories only. `year.svg` uses the portrait's<br>
-character ramp: `:` `+` `#` `@`, quiet to loud.
+<p align="center"><img src="assets/footer.svg" width="100%" alt="Available for work — AI-driven mobile products, end to end."/></p>
